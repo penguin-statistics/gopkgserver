@@ -23,7 +23,7 @@ COPY . .
 RUN CGO_ENABLED=0 go build -trimpath -o gopkgserver .
 
 # runner: plain Alpine, no Go toolchain
-FROM alpine:3.24 AS runner
+FROM alpine:3.25 AS runner
 WORKDIR /app
 RUN apk add --no-cache tini
 # Tini is now available at /sbin/tini
